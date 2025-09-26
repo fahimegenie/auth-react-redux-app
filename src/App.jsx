@@ -10,6 +10,7 @@ import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 import Profile from './pages/Profile';
 import Posts from './pages/Posts';
+import ForgotPassword from './pages/ForgotPassword';
 
 // Protected Route Component
 const ProtectedRoute = ({ children }) => {
@@ -46,6 +47,8 @@ function App() {
                 <Login />
               </PublicRoute>
             } />
+            <Route path="/forgot-password" element={<ForgotPassword />} />
+
             
             {/* Protected routes */}
             <Route path="/" element={

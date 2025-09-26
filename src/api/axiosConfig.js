@@ -1,6 +1,4 @@
 import axios from 'axios';
-import { toast } from 'react-hot-toast';
-
 // Create axios instance with default config
 const axiosInstance = axios.create({
   baseURL: import.meta.env.VITE_API_BASE_URL,
@@ -46,9 +44,9 @@ axiosInstance.interceptors.response.use(
     
     // Handle different error types
     if (error.response?.status === 401) {
-      localStorage.removeItem('authToken');
-      localStorage.removeItem('userData');
-      window.location.href = '/login';
+      // localStorage.removeItem('authToken');
+      // localStorage.removeItem('userData');
+      // window.location.href = '/login';
     }
     
     return Promise.reject(error);

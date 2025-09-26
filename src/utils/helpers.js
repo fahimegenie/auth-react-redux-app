@@ -3,7 +3,10 @@ export const storage = {
   get: (key, defaultValue = null) => {
     try {
       const item = localStorage.getItem(key);
-      return item ? JSON.parse(item) : defaultValue;
+      if (item === null || item === "undefined" || item === "null") {
+        return defaultValue;
+      }
+      return JSON.parse(item);
     } catch (error) {
       console.error('Error getting from localStorage:', error);
       return defaultValue;

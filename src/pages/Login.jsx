@@ -1,3 +1,4 @@
+// Login.js (Updated)
 import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAppDispatch, useAppSelector } from '../hooks/reduxHooks';
@@ -83,6 +84,12 @@ const Login = () => {
                     placeholder="Enter your password"
                     required
                   />
+                </div>
+
+                <div className="mb-3 text-end">
+                  <Link to="/forgot-password" className="text-decoration-none">
+                    Forgot your password?
+                  </Link>
                 </div>
 
                 <button
